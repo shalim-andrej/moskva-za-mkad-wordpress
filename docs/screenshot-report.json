@@ -1,0 +1,15 @@
+{
+  "repo": "moskva-za-mkad-wordpress",
+  "source": "live",
+  "live_check": {
+    "url": "https://moskva-za-mkad.site.je/",
+    "status": 200,
+    "title": "Москва за МКАД — выходные ближе, чем кажется",
+    "final_url": "https://moskva-za-mkad.site.je/?i=1"
+  },
+  "desktop": "1440×960",
+  "mobile": "390×844",
+  "desktop_overflow": false,
+  "mobile_overflow": false,
+  "javascript_errors": []
+}

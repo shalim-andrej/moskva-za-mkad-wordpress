@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.cache/
+configuration.php
+wp-config.php
+*.log
